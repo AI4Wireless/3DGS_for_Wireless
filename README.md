@@ -20,6 +20,14 @@ If there are any omissions in the collection of the papers, please feel free to 
   Paper Authors: Jinya Zhang, Jiajia Guo, Chao-Kai Wen, Shi Jin
 
 ## Research Papers
+- **[PINN-GS](https://arxiv.org/abs/2611.40706)** (Nov. 2026): PINN-GS integrates physics into the rendering pipeline rather than appending it afterward.  
+  Paper Title: Short Paper: Rendering the Field, Obeying the Physics: Scene-Aware 3D Gaussian Splatting for Wireless Radiation Fields  
+  Paper Authors: Jingzhou Shen, Xuyu Wang
+
+- **[WRGS](https://arxiv.org/abs/2611.38587)** (Nov. 2026): WRGS integrates a wave-aware electromagnetic scattering model with two-bounce Gaussian ray tracing for RF relighting.  
+  Paper Title: Beyond Optical Models: Wave-Aware Gaussian Splatting with Two-Bounce Transport for RF Relighting  
+  Paper Authors: Hailiang Lu, Hongyu Mu, Wei Xu, Jie Liu, Yao Yao, Xun Cao, Jianhua Zhang
+
 - **[MIMO-GS](https://arxiv.org/abs/2610.36880)** (Oct. 2026): MIMO-GS renders MIMO beam pair power maps via dual-sided projection and beam pair splatting for efficient multiuser beam management  
   Paper Title: Spatial MIMO Channel Rendering: A 3D Gaussian Splatting Approach  
   Paper Authors: Juntaek Han, Geonha Kim, Chaozheng Wen, Ahmed Alkhateeb, Jun Zhang, Jeonghun Park
